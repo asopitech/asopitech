@@ -75,6 +75,7 @@ See "What I'm building right now" for what is actually active, and
 
 - 🐦 X: [@asopitech_iot](https://x.com/asopitech_iot)
 - 💬 お問い合わせ / Contact: <https://asopi.tech/contact>
+- 💼 日本国内の企業向けに、[AIエージェント導入とRAG構築のご相談](https://asopi.tech/services/poc-development?utm_source=github&utm_medium=profile&utm_campaign=inquiry&utm_content=readme)を受け付けています。 / Consulting for companies in Japan: AI agent adoption and RAG / GraphRAG development.
 - ❤️ GitHub Sponsors: <https://github.com/sponsors/asopitech>
 - ☕ Buy Me a Coffee: <https://buymeacoffee.com/asopitechia>
 
